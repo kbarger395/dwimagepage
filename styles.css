@@ -1,0 +1,46 @@
+@charset "UTF-8";
+body div {
+    margin-left: 15%;
+    width: 70%;
+    background-color: #6B4D57;
+}
+body {
+    background-color: #DDC8C4;
+}
+.banner {
+    width: 100%;
+}
+.banner img {
+    width: 100%;
+    height: auto;
+}
+.floatpicright p img {
+    width: 33%;
+    height: auto;
+    float: right;
+}
+.floatpicright {
+}
+article {
+    clear: both;
+    color: #ffffff;
+}
+.floatpicleft {
+    text-align: right;
+}
+.floatpicleft p img {
+    width: 33%;
+    height: auto;
+    float: left;
+}
+
+.floatpiccenter p {
+    text-align: center;
+}
+.floatpiccenter p img {
+    width: 33%;
+    height: auto;
+}
+section article p {
+    text-align: center;
+}
